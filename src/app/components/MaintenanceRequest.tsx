@@ -4,7 +4,7 @@ import { useState } from "react";
 
 export function MaintenanceRequest() {
   const [category, setCategory] = useState("");
-  const [location, setLocation] = useState("maria-regina-318");
+  const [location, setLocation] = useState("maria-regina-101");
   const [priority, setPriority] = useState("normal");
   const [description, setDescription] = useState("");
   const [submitted, setSubmitted] = useState(false);
@@ -78,7 +78,7 @@ export function MaintenanceRequest() {
             className="w-full px-4 py-3 bg-white border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#9B1B30] focus:border-transparent"
             required
           >
-            <option value="maria-regina-318">Maria Regina Hall - Room 318 (Your Room)</option>
+            <option value="maria-regina-101">Maria Regina Hall - Room 101 (Your Room)</option>
             <option value="maria-regina-common">Maria Regina Hall - Common Area</option>
             <option value="maria-regina-bathroom">Maria Regina Hall - Floor 3 Bathroom</option>
             <option value="maria-regina-laundry">Maria Regina Hall - Laundry Room</option>
@@ -220,10 +220,10 @@ export function MaintenanceRequest() {
             For emergencies (flooding, electrical hazards, lockouts), call:
           </p>
           <a
-            href="tel:516-323-4200"
+            href="tel:516-323-3463"
             className="text-sm font-semibold text-blue-900 hover:underline"
           >
-            Residence Life: 516-323-4200
+            Residence Life: 516-323-3463
           </a>
           <br />
           <a

@@ -91,8 +91,8 @@ export function CareerAppointment() {
             <Phone className="w-5 h-5 text-gray-600" />
             <div>
               <p className="text-sm text-gray-500">Phone</p>
-              <a href="tel:516-323-4150" className="text-gray-900 font-medium hover:text-[#9B1B30]">
-                516-323-4150
+              <a href="tel:516-323-3470" className="text-gray-900 font-medium hover:text-[#9B1B30]">
+                516-323-3470
               </a>
             </div>
           </div>
@@ -100,8 +100,8 @@ export function CareerAppointment() {
             <Mail className="w-5 h-5 text-gray-600" />
             <div>
               <p className="text-sm text-gray-500">Email</p>
-              <a href="mailto:careers@molloy.edu" className="text-gray-900 font-medium hover:text-[#9B1B30]">
-                careers@molloy.edu
+              <a href="mailto:jobsandinternships@molloy.edu" className="text-gray-900 font-medium hover:text-[#9B1B30]">
+                jobsandinternships@molloy.edu
               </a>
             </div>
           </div>
@@ -109,7 +109,7 @@ export function CareerAppointment() {
             <MapPin className="w-5 h-5 text-gray-600" />
             <div>
               <p className="text-sm text-gray-500">Location</p>
-              <p className="text-gray-900 font-medium">Public Square 330</p>
+              <p className="text-gray-900 font-medium">Public Square 320</p>
             </div>
           </div>
         </div>

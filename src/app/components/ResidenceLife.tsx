@@ -51,7 +51,7 @@ export function ResidenceLife() {
             </div>
             <div>
               <h3 className="font-semibold text-gray-900">Maria Regina Hall</h3>
-              <p className="text-sm text-gray-600">Room 318</p>
+              <p className="text-sm text-gray-600">Room 101</p>
             </div>
           </div>
           
@@ -177,12 +177,12 @@ export function ResidenceLife() {
           <div className="space-y-2">
             <div className="flex items-center gap-2 text-sm text-gray-700">
               <Phone className="w-4 h-4 text-gray-600" />
-              <a href="tel:516-323-4200" className="hover:text-[#9B1B30] font-medium">516-323-4200</a>
+              <a href="tel:516-323-3463" className="hover:text-[#9B1B30] font-medium">516-323-3463</a>
             </div>
             <div className="flex items-center gap-2 text-sm text-gray-700">
               <Mail className="w-4 h-4 text-gray-600" />
-              <a href="mailto:reslife@molloy.edu" className="hover:text-[#9B1B30]">
-                reslife@molloy.edu
+              <a href="mailto:residencelife@molloy.edu" className="hover:text-[#9B1B30]">
+                residencelife@molloy.edu
               </a>
             </div>
           </div>

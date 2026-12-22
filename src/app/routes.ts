@@ -15,6 +15,7 @@ import { ClubDetail } from "./components/ClubDetail";
 import { ResidenceLife } from "./components/ResidenceLife";
 import { Notifications } from "./components/Notifications";
 import { MaintenanceRequest } from "./components/MaintenanceRequest";
+import { MealSwipe } from "./components/MealSwipe";
 
 export const router = createBrowserRouter([
   {
@@ -37,6 +38,7 @@ export const router = createBrowserRouter([
       { path: "notifications", Component: Notifications },
       { path: "maintenance-request", Component: MaintenanceRequest },
       { path: "maintenance", Component: MaintenanceRequest },
+      { path: "meal-swipe", Component: MealSwipe },
     ],
   },
 ]);

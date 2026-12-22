@@ -195,6 +195,19 @@ export function Campus() {
       {/* Dining Tab */}
       {activeTab === "dining" && (
         <div className="px-6 py-6 space-y-4">
+          <Link
+            to="/meal-swipe"
+            className="bg-gradient-to-r from-[#9B1B30] to-[#7A1625] text-white rounded-xl shadow-sm p-4 flex items-center gap-4 hover:shadow-md transition-shadow"
+          >
+            <div className="bg-white/20 p-3 rounded-lg">
+              <Utensils className="w-6 h-6" />
+            </div>
+            <div className="flex-1">
+              <h3 className="font-semibold">Meal Swipe Builder</h3>
+              <p className="text-sm text-red-100 mt-1">See what one swipe gets you</p>
+            </div>
+            <ChevronRight className="w-5 h-5" />
+          </Link>
           {diningHalls.map((hall) => (
             <div
               key={hall.id}

@@ -1,10 +1,15 @@
 import { X, Calendar, MapPin, Sparkles } from "lucide-react";
 import { useState, useEffect } from "react";
 
+const EVENT_END = new Date("2026-03-15T21:30:00-04:00");
+
 export function PromotionalBanner() {
   const [isVisible, setIsVisible] = useState(false);
 
   useEffect(() => {
+    // Don't advertise an event that already happened
+    if (new Date() > EVENT_END) return;
+
     // Check if banner has been shown before
     const hasSeenBanner = localStorage.getItem("tedx-banner-seen");
     if (!hasSeenBanner) {
