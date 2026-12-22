@@ -91,8 +91,8 @@ export function CounselingAppointment() {
             <Phone className="w-5 h-5 text-gray-600" />
             <div>
               <p className="text-sm text-gray-500">Phone</p>
-              <a href="tel:516-323-4040" className="text-gray-900 font-medium hover:text-[#9B1B30]">
-                516-323-4040
+              <a href="tel:516-323-3484" className="text-gray-900 font-medium hover:text-[#9B1B30]">
+                516-323-3484
               </a>
             </div>
           </div>
@@ -100,8 +100,8 @@ export function CounselingAppointment() {
             <Mail className="w-5 h-5 text-gray-600" />
             <div>
               <p className="text-sm text-gray-500">Email</p>
-              <a href="mailto:counseling@molloy.edu" className="text-gray-900 font-medium hover:text-[#9B1B30]">
-                counseling@molloy.edu
+              <a href="mailto:counselingcenter@molloy.edu" className="text-gray-900 font-medium hover:text-[#9B1B30]">
+                counselingcenter@molloy.edu
               </a>
             </div>
           </div>

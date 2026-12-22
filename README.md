@@ -26,6 +26,8 @@ The One-Stop Shop App aims to simplify and enhance the student experience by con
 - **Work Orders / Maintenance** — Submit and track maintenance requests
 - **Spirit Store** — Molloy merchandise and Lions gear catalog
 - **Residence Life** — Housing information and resources
+- **Victor** — AI campus assistant. Runs on Claude, only inside the claude.ai preview. Not connected to Molloy's own Victor yet: replace `askVictor` in `src/shared/victor.ts` to connect it
+- **Meal Swipe Builder** — Shows what one swipe covers and which swaps apply. Sample menu and rules live in `src/app/utils/mealSwipe.ts`
 - **Library** — Library resources, hours, and book checkouts
 - **Notifications** — Campus-wide announcements and alerts
 - **Student Profile** — Personalized student account view
